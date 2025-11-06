@@ -1,0 +1,40 @@
+body{
+    background-image:url("nature.jpeg") ;
+    background-size:cover;
+    background-repeat: no-repeat
+}
+na{
+    color:rgb(16, 20, 20);
+    height: 50px;
+    padding:30px;
+    position: static;
+}
+ul li{
+    display:inline;
+    font-size:x-large;
+}
+.home{
+    padding-left: 400px;
+    font-size: x-large;
+}
+.des{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+    margin-top: 2cm;
+}
+a{
+    text-decoration: none;
+}
+img{
+    margin-left: 4px;
+}
+
+   /* background-color: darkslategray;
+    border-radius: 1cm;
+    border-color: black;
+    padding-right: 2cm;
+    padding-top: 2cm;
+

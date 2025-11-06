@@ -1,0 +1,49 @@
+body{
+      background-image: url("1.jpeg");
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+na{
+    display:flex;
+    height: 50px;
+    padding:30px;
+    position: static;
+}
+.wel{
+    color: aliceblue;
+    justify-content: space-between;
+    margin-top:70px;
+}
+ul li{
+    display:inline;
+    font-size:x-large;
+}
+.home{
+    margin-top: 1cm;
+    padding-left: 400px;
+    font-size: x-large;
+}
+a{
+    text-decoration: none;
+}
+ .wel button{
+    text-decoration: transparent;
+}
+.back{
+    background-color: sandybrown;
+    width:400px;
+    height: 370px;
+    margin-left: 600px;
+    margin-top: 10px;
+}
+.background{
+    margin-left: 15cm;
+    margin-top: 1px;
+}
+.one{
+    background-color: darkgreen;
+}
+.one:hover{
+    background-color: red;
+}
+

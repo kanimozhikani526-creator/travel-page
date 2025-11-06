@@ -1,0 +1,39 @@
+body{
+    background-image: url("kground 2.jpeg");
+    background-size:cover;
+    background-repeat: no-repeat;
+}
+na{
+    color:rgb(16, 20, 20);
+    height: 50px;
+    padding:30px;
+    position: static;
+}
+ul li{
+    display:inline;
+    font-size:x-large;
+}
+.home{
+    padding-left: 400px;
+    font-size: x-large;
+}
+.des{
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    margin-left: 5px;
+}
+a{
+    text-decoration: none;
+}
+div{
+    margin-top: 1cm;
+
+}
+.one{
+    background-color:lawngreen;
+}
+.one:hover{
+    background-color: orangered;
+}
